@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "256686824594",
+    "project_id": "sirfsnaps-1599e",
+    "storage_bucket": "sirfsnaps-1599e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:256686824594:android:f956bfd4a62880ffdf9a4b",
+        "android_client_info": {
+          "package_name": "com.example.hackathon_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmiU6JuDQRF0c5-sNxSijQ794keXC4qlU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:256686824594:android:d945267f28bd8072df9a4b",
+        "android_client_info": {
+          "package_name": "com.example.snapfeed"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmiU6JuDQRF0c5-sNxSijQ794keXC4qlU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
